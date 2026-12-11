@@ -1,3 +1,9 @@
+#QUESTION
+#Build a simple car game with commands like 'start', 'stop', 'help', 'quit'. 
+#'start' print the statement that car has started, 'stop' print the statement that the car has stopped, 'quit' just quits the game
+#'help' displays all the car commands
+#NOTE: The should accept one type of command at a time, if the command is 'start' and again the user enters 'start' a mad message or a statement of your own should display
+
 instr2 = ""
 while True:
     instr = input("> ").lower()
